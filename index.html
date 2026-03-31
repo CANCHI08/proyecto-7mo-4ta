@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8"> <!-- esto configura la codificacion para que los caracteres propios del espeañol se vean correctamente -->
+	<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- configura el tamaño de la pagina para que coincida con el ancho de la pantalla dispositivo -->
+	<meta author="Santiago Canchi">
+	<meta description="Hola soy la paginita de Santiago">
+	<meta keywords="pagina, presentacion, Santiago, alumno, informatica, 760, programacion, Chubut, Comodoro Rivadavia"> <!-- entre 30 y 80 palabras clave que permitan encontrar la pagina web -->
+	<link rel="stylesheet" type="text/css" href="css/miestilo.css"> <!-- esta es mi hoja de estilo -->
+	<title> soy el titulo de la pestaña del navegador</title>
+</head>
+<body>
+	<header id="inicio">
+		<center><img src="assets/img/yo.jpeg" height="450px"></center>
+	</header>
+	<nav>
+		<article id="sobremi"></article>
+	<center>
+		<a href="#inicio"><button>Inicio</button></a>
+		<a href="#sobremi"><button>Sobre mi</button></a>
+		<a href="#galeria"><button>Galeria</button></a>
+	</center>
+</nav>
+	<main>
+		<section>
+			<article>
+				<center>
+				<h1>Esta es una pagina sobre mi</h1>
+				<br>
+				<h2>Santiago Canchi</h2>
+				<p>Soy Santiago Canchi, alumno de informatica de 760</p>
+				<p>En mis tiempos libres suelo jugar a los videojuegos</p>
+				<p>Durante las vacaciones estoy jugando y de vez en cuando suelo salir con la familia a pasear</p>
+			</center>
+			</article>
+			<article>
+				<center>
+					<br>
+				<h2 id="galeria"> Galeria de fotos (mis logros)</h2>
+				</center>
+				<div class="padre">
+					<div class="hijo">
+					<img src="assets/img/yo1.jpeg" height="500px">
+				</div>
+				<div class="hijo">
+					<img src="assets/img/yo2.jpeg" height="500px">
+				</div>
+				<div class="hijo">
+					<img src="assets/img/yo3.jpeg" height="500px">
+				</div>
+			</div>
+			</article>
+		</section>
+	</main>
+
+<br>
+<section>
+	<center>
+		<form action="insertar.php" method="post">	
+				<h2 id="encuesta"> Encuesta</h2>
+				</center>
+				<center>
+				<div class="padre">
+					<div class="encuesta">
+						<h2> Nombre </h2>
+					<input type="text"	name="cNombre">
+				</div>
+				<div class="encuesta">
+						<h2> Apellido </h2>
+					<input type="text"	name="cApellido">
+				</div>
+			</center>
+			<center>
+			<div class="padre">
+				<div class="encuesta">
+						<h2> Asunto </h2>
+					<input type="text"	name="cAsunto">
+				</div>
+				<div class="encuesta">
+						<h2> Email </h2>
+					<input type="email"	name="cEmail">
+				</div>
+			</div>
+		</center>
+		<div class="padre">
+			<center>
+				<div class="encuesta">
+						<h2> Telefono </h2>
+					<input type="number"	name="cTelefono">
+				</div>
+				<div class="encuesta">
+						<h2> Consulta </h2>
+					<input type="text"	name="cConsulta">
+				</div>
+			</div>
+			</center>
+</section>
+
+	<footer>
+				<hr>
+				<center>
+					<p>Copyright 2026 - Todos los derechos reservados - Santiago producciones moviles - &copy</p>
+				</center>
+	</footer>
+	<a href="#inicio"><button>Volver arriba</button></a>
+</body>
+</html>

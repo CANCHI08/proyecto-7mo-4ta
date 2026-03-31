@@ -1,0 +1,29 @@
+body{
+	background-color: darkcyan;
+}
+header{
+	background-color: yellow;
+}
+nav{
+	background-color: black;
+}
+main{
+	background-color: orange;
+}
+
+#sobremi{
+
+}
+#galeria{
+
+}
+.padre{
+	display: flex;
+	justify-content: space-between;
+}
+.hijo{
+	border: 2px solid white;
+}
+.fotos{
+	width: 200px;
+}
